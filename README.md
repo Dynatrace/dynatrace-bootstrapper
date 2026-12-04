@@ -131,11 +131,11 @@ ensuring the CodeModule is properly copied and configured before the main applic
 
 #### `--enable-attributes-dt-kubernetes`
 
-*Example*: `--enable-attributes-dt-kubernetes=false`
+*Example*: `--enable-attributes-dt-kubernetes=true`
 
 - This is an **optional** arg
-  - Defaults to `true`
-- The `--enable-attributes-dt-kubernetes` arg controls whether the deprecated `dt.kubernetes.*` attributes (`dt.kubernetes.cluster.id`, `dt.kubernetes.workload.kind`, `dt.kubernetes.workload.name`) are added to the metadata enrichment files. Set to `false` to opt out of these deprecated attributes.
+  - Defaults to `false`
+- The `--enable-attributes-dt-kubernetes` arg controls whether the deprecated `dt.kubernetes.*` attributes (`dt.kubernetes.cluster.id`, `dt.kubernetes.workload.kind`, `dt.kubernetes.workload.name`) are added to the metadata enrichment files. Set to `true` to opt in to these deprecated attributes.
 
 #### `--suppress-error`
 
